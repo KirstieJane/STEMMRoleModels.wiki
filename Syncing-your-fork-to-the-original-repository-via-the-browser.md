@@ -19,6 +19,9 @@ Briefly:
   This means you're up to date and you don't have to do anything. Phew. :relieved:
  + A list of commits.
   These are the changes that have happened in the repository since you forked your version. Go to step 7.
-7. 
+7. Create a pull request.
+    Note that this pull request is **to you**! So you can confirm that it's ok and merge it when necessary. And if there are any merge conflicts then it's up to you to figure out what's gone wrong and sort them out.
 
- 
+And now you're ready to continue working on your fork :smiley: :boom: :tada: 
+
+Well done!
