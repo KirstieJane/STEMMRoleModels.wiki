@@ -4,9 +4,9 @@ This can lead to problems when you try to create a [pull request](https://help.g
 
 While GitHub has instructions for [merging an upstream repository into your fork](https://help.github.com/articles/merging-an-upstream-repository-into-your-fork/) they require you to have git installed on your local machine.
 
-Fortunately, the cool kids from the [Mozilla Science Working Open Workshop](https://www.mozillascience.org/working-open-workshop-february-2016) had the answer. You **can update your fork in the browser** by following the easy steps laid out in [this stack overflow answer](http://stackoverflow.com/questions/20984802/how-can-i-keep-my-fork-in-sync-without-adding-a-separate-remote/21131381#21131381).
+Fortunately, when Kirstie reached out to the cool kids from the [Mozilla Science Working Open Workshop](https://www.mozillascience.org/working-open-workshop-february-2016) they gave her the answer. And it turns out there was an answer on the interwebs already: you **can update your fork in the browser** by following the easy steps laid out in [this Stack Overflow answer](http://stackoverflow.com/questions/20984802/how-can-i-keep-my-fork-in-sync-without-adding-a-separate-remote/21131381#21131381).
 
-That Stack Overflow answer has picture which are really helpful, but briefly, here's what you do:
+The Stack Overflow [link](http://stackoverflow.com/questions/20984802/how-can-i-keep-my-fork-in-sync-without-adding-a-separate-remote/21131381#21131381) has pictures which are really helpful, but briefly, here's what you do:
 
 1. Open **your** fork of the repository.
 
