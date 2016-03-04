@@ -20,6 +20,8 @@ The Stack Overflow [link](http://stackoverflow.com/questions/20984802/how-can-i-
 
 5. Change the **head fork** to the upstream (original) repository
 
+    Note at this point that if you were in control of everything at GitHub you would probably just have put a little button in between the base for and head fork that would have flipped them for you rather than doing all these clicks. You might even had added in a separate button to check for upstream changes! But [they do know that this is a bit of a silly hack](https://github.com/isaacs/github/issues/121) and they're working hard on a bunch of other cool stuff so we'll let them off this one.
+
 6. You'll see one of two options:
  + "There isn’t anything to compare"
   This means you're up to date and you don't have to do anything. Phew. :relieved:
