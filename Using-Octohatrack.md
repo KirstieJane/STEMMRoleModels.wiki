@@ -11,3 +11,4 @@ These are the commands:
 
 Boom :tada: :balloon: :sparkles: 
 
+Don't forget to then merge these changes into the `gh-pages` branch.
