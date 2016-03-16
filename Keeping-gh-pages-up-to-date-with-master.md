@@ -30,5 +30,6 @@ Following the instructions from http://metafizzy.co/blog/one-docs-to-rule-them-a
 
 5. Once you've dealt with the merge conflicts though, go ahead and push the changes:
 
+        git commit -m "keeping up to date with master" -a
         git push
 
