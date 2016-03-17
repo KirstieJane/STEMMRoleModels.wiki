@@ -7,7 +7,7 @@ At the moment you can only see the contributors for a github repo via https://la
 ###Instructions
 
 * Install the [Scrapbook](https://addons.mozilla.org/en-US/firefox/addon/scrapbook/) Firefox add on
-* Create the Lets Build a Hat Rack contributers page for your project:
+* Create the Lets Build a Hat Rack contributors page for your project:
   * Go to https://labhr.github.io/js-hatrack/
   * Login with GitHub 
   * Enter the repository name
