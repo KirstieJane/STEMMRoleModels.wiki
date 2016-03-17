@@ -1,4 +1,4 @@
-# Save a static version of the js-hatrack page
+###Background
 
 At the moment you can only see the contributors for a github repo via https://labhr.github.io/js-hatrack/ if you're logged into GitHub (because the information is pulled in real time to create the webpage and you need to be verified by GitHub to be allowed to send enough requests to compile the information). We'd like to host a page on the STEMM Role Models website that means ***anyone*** can see who has contributed without requiring the buy in of creating a GitHub account.
 
